@@ -35,7 +35,7 @@
   <section class="hero wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">Self-hosted · Open-core · v0.3.0</div>
+        <div class="eyebrow">Self-hosted · Open source · MIT</div>
         <h1 class="display">Every access decision,<br>on the record.<br><span class="red">Verifiably.</span></h1>
         <p class="lede">
           IAG ingests identities and their access from LDAP, Microsoft Entra ID, SQL or
@@ -49,14 +49,14 @@
           <span class="stamp ok" style="margin-left:6px;">Audit chain verified</span>
         </div>
         <div class="hero-meta">
-          <span><span class="dot"></span>288 backend tests green</span>
+          <span><span class="dot"></span>363 backend tests green · Dec 2026</span>
           <span><span class="dot"></span>Fault-tolerance smoke-tested</span>
-          <span><span class="dot"></span>MIT-ish self-host, no phoning home</span>
+          <span><span class="dot"></span>MIT-licensed self-host, no phoning home</span>
         </div>
       </div>
 
       <aside class="sheet sheet-lines ledger-margin chain-panel" aria-label="Audit chain sample">
-        <h3><span>AUDIT_ENTRIES · TAIL</span> <span class="live">● LIVE</span></h3>
+        <h3><span>AUDIT_ENTRIES · TAIL</span> <span class="live">● SAMPLE</span></h3>
         <div id="chainfeed">
           <div class="chain-row">
             <span class="seq">#0001</span><span class="hash">b91c4a6f…7d02</span><span class="act sync">SYNC</span>
@@ -80,7 +80,7 @@
       <div class="sheet pillar ledger-margin">
         <span class="num">§ 1.1</span>
         <h3>Ingest from anywhere</h3>
-        <p>CSV uploads and live connectors — LDAP/AD, Entra ID, SQL, CSV-on-URL — normalize accounts and access into a stable entitlement catalog. Re-syncs refresh; they never duplicate.</p>
+        <p>CSV uploads and live connectors — LDAP/AD, Entra ID, SQL — normalize accounts and access into a stable entitlement catalog. Re-syncs refresh; they never duplicate.</p>
       </div>
       <div class="sheet pillar ledger-margin">
         <span class="num">§ 1.2</span>
@@ -136,7 +136,7 @@
       <span class="count">§ 03 — SPECIMENS</span>
     </div>
     <p style="color: var(--ink-soft); margin: -20px 0 34px; max-width: 40em;">
-      Not mockups. These are working views of IAG v0.3.0, captured by an automated
+      Not mockups. These are working views of IAG, captured by an automated
       evidence pipeline that screenshots the running stack and verifies the audit
       chain on every docs build.
     </p>
@@ -146,12 +146,12 @@
         <figcaption class="cap"><span class="t">Dashboard</span><span class="fig">FIG. 02</span></figcaption>
       </figure>
       <figure class="specimen">
-        <img src="assets/img/screenshots/03-identities.png" alt="Identities table with department, source and risk columns" loading="lazy">
+        <img src="assets/img/screenshots/03-identities.png" alt="Identities directory with an Add identity button and per-row Edit, Deactivate and Delete actions" loading="lazy">
         <figcaption class="cap"><span class="t">Identities</span><span class="fig">FIG. 03</span></figcaption>
       </figure>
       <figure class="specimen">
         <img src="assets/img/screenshots/05-entitlements.png" alt="Entitlement catalog with normalized roles and applications" loading="lazy">
-        </pagesfigcaption class="cap"><span class="t">Entitlement catalog</span><span class="fig">FIG. 05</span></figcaption>
+        <figcaption class="cap"><span class="t">Entitlement catalog</span><span class="fig">FIG. 05</span></figcaption>
       </figure>
       <figure class="specimen">
         <img src="assets/img/screenshots/06-campaigns.png" alt="Certification campaign list with progress bars" loading="lazy">
@@ -183,7 +183,7 @@
       <span class="count">§ 05 — PROOF</span>
     </div>
     <div class="proof">
-      <div class="sheet proof-cell"><div class="n">288</div><div class="l">backend tests</div></div>
+      <div class="sheet proof-cell"><div class="n">363</div><div class="l">backend tests · Dec 2026</div></div>
       <div class="sheet proof-cell"><div class="n">3×</div><div class="l">stateless replicas</div></div>
       <div class="sheet proof-cell"><div class="n">1</div><div class="l">writer of truth (postgres)</div></div>
       <div class="sheet proof-cell"><div class="n">SHA-256</div><div class="l">hash-chained audit</div></div>
@@ -210,7 +210,7 @@ Browser ──▶ nginx (LB; no DB creds, no writes)
       <div class="arch-notes">
         <div class="arch-note">
           <h4>STATELESS REPLICAS</h4>
-          <p>Kill any app replica mid-request and the worst case is one retried request. Sessions are signed stateless JWTs — any replica validates any session.</p>
+          <p>Kill any app replica mid-request and the worst case is one retried request. Sessions are signed stateless tokens — any replica validates any session.</p>
         </div>
         <div class="arch-note">
           <h4>TRANSACTIONAL AUDIT</h4>
@@ -278,7 +278,7 @@ docker compose up -d --build
 <footer class="footer">
   <div class="wrap footer-inner">
     <span>IAG — Identity &amp; Access Governance, self-hosted.</span>
-    <span class="fine">LEDGER NO. v0.3.0 · <a href="https://github.com/ponofinlayson-web/iag">GITHUB</a> · <a href="https://docs.iam-simplified.com">DOCS</a></span>
+    <span class="fine">LEDGER · DEC 2026 · <a href="https://github.com/ponofinlayson-web/iag">GITHUB</a> · <a href="https://docs.iam-simplified.com">DOCS</a></span>
   </div>
 </footer>
 
